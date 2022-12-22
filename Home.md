@@ -1,7 +1,8 @@
 ## Navigeer door deze wiki heen.
-* 📝 [Schetsen](https://github.com/kosterm14/fix-the-flow-ui-events/wiki/1.-%F0%9F%93%9D-Schetsen)
-* 📲 [Integreren](https://github.com/kosterm14/fix-the-flow-ui-events/wiki/2.-%F0%9F%93%B2-Integreren)
+* [Interactie](https://github.com/kosterm14/fix-the-flow-interactive-website/wiki/1.-Interactie)
+* [Code/Design review](https://github.com/kosterm14/fix-the-flow-interactive-website/wiki/2.-Code-Design-review)
+* [User test](https://github.com/kosterm14/fix-the-flow-interactive-website/wiki/3.-User-test)
 
 ## Navigeer door deze Repository heen.
-* 💻 [Code](https://github.com/kosterm14/fix-the-flow-ui-events)
-* ❌ [Issues](https://github.com/kosterm14/fix-the-flow-ui-events/issues)
+* 💻 [Code](https://github.com/kosterm14/fix-the-flow-interactive-website)
+* ❌ [Issues](https://github.com/kosterm14/fix-the-flow-interactive-website/issues)
